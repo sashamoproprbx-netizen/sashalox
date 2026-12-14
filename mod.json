@@ -1,9 +1,11 @@
 {
-	"geode": "4.0.0",
-	"gd": "*",
-	"version": "v1.0.0",
-	"id": "sasha.sashalox",
-	"name": "sashalox",
-	"developer": "sasha",
-	"description": "Test mod: shows a popup on game start."
+"geode": "6.1.0",
+"gd": {
+"android": "*"
+},
+"version": "v1.0.0",
+"id": "sasha.sashalox",
+"name": "sashalox",
+"developer": "sasha",
+"description": "Test mod: shows a popup on game start."
 }
