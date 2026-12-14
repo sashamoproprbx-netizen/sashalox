@@ -11,8 +11,17 @@ class $modify(SashaMenuLayer, MenuLayer) {
         static bool shown = false;
         if (!shown) {
             shown = true;
-            FLAlertLayer::create("sashalox", "Mod started!", "OK")->show();
+            // small delay so the menu is already the running scene
+            this->runAction(CCSequence::create(
+                CCDelayTime::create(0.7f),
+                CCCallFunc::create(this, callfunc_selector(SashaMenuLayer::showSashaPopup)),
+                nullptr
+            ));
         }
         return true;
+    }
+
+    void showSashaPopup() {
+        FLAlertLayer::create("sashalox", "Mod started!", "OK")->show();
     }
 };
